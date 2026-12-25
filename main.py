@@ -1,9 +1,16 @@
+"""One bowl, five minutes: best high-protein snack.
+
+A warm tuna melt instead of another cold tuna salad — cottage cheese
+melts into the sauce, pickle and chili crisp cut the richness, and the
+protein number lands last. Tuna, egg and cottage cheese stack three
+cheap protein sources to about 44g with no protein powder. The line is
+174 characters, inside the 180-character limit, and names the method,
+the ingredients, the protein count and the time in one breath.
+"""
+
 import os
 from pathlib import Path
 
-# One bowl, five minutes: a warm tuna melt instead of another cold tuna
-# salad — cottage cheese melts into the sauce, pickle and chili crisp
-# cut the richness, and the protein number lands last.
 LINE = (
     "Microwave tuna mashed with cottage cheese and mustard for 60 seconds, "
     "stir in a chopped boiled egg, pickle and chili crisp: a bubbling "
